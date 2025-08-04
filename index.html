@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IAM_ALONE Portofilo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-theme">
+    <button id="themeButton" onclick="change_theme()">
+        Light
+    </button>
+    <center>
+        <div class="main">
+            <center>
+                <p class="center"><p style="font-size: 20px;">Hi, My name is</p> <b style="font-size: 30px;">Adhem</b></p>
+            </center>
+            <h4 style="padding-top: 30px;" class="about">Hey, I'm a developer who's been building stuff for about 4 years now—websites, apps, even games. I’ve made projects like a Google and YouTube clone, my own browser called Carrot, and a chatbot I named Byte Bot. I love messing around with ideas and turning them into real, working things. Along the way, I’ve picked up a few certificates in HTML, CSS, JavaScript, Bootstrap, and Python. But honestly, I just really enjoy solving problems and learning new things as I go.</h4>
+
+            <div class="certificates">
+                <center>
+                    <h1 style="margin-top: 50px;">Certificates</h1>
+                </center>
+                <div>
+                    <center>
+                        <h2 class="card-list-title" style="margin-top: 10px;">Front End</h2>
+                    
+                        <div class="card-list">
+                            <div class="card">
+                                <img src="assests/html_css.png" style="border-radius: 10px;" alt="html_css" width="250px" onclick="window.location.href = 'assests/html_css.html'">
+                                <center>
+                                    <h3>HTML and CSS</h3>
+                                </center>
+                            </div>
+                            <div class="card">
+                                <img src="assests/javascript.png" style="border-radius: 10px;" alt="JavaScript" width="250px" onclick="window.location.href = 'assests/javascript.html'">
+                                <center>
+                                    <h3>JavaScript</h3>
+                                </center>
+                            </div>
+                            <div class="card">
+                                <img src="assests/bootstrap.png" style="border-radius: 10px;" alt="Bootstrap" width="250px" onclick="window.location.href = 'assests/bootstrap.html'">
+                                <center>
+                                    <h3>Bootstrap</h3>
+                                </center>
+                            </div>
+                            <div class="card">
+                                <img src="assests/responsive-web-design.png" style="border-radius: 10px;" alt="Bootstrap" width="250px" onclick="window.location.href = 'assests/responsive-web-design.html'">
+                                <center>
+                                    <h3>Responsive Web Design</h3>
+                                </center>
+                            </div>
+                            <div class="card">
+                                <img src="assests/javascript-algorithms-and-data-structures.png" style="font-size: 10px; border-radius: 10px;" alt="Bootstrap" width="250px" onclick="window.location.href = 'assests/javascript-algorithms-and-data-structures.html'">
+                                <center>
+                                    <h3>JavaScript Algorithms</h3>
+                                </center>
+                            </div>
+                        </div>
+
+                        <h2 style="margin-top: 10px;">Python</h2>
+
+                        <div class="card-list">
+                            <div class="card">
+                                <img src="assests/python_one.png" style="border-radius: 10px;"width="250px" alt="python_one" onclick="window.location.href = 'assests/python-one.html'">
+                                <center>
+                                    <h3>Python 1</h3>
+                                </center>
+                            </div>
+                            <div class="card">
+                                <img src="assests/python_two.png" style="border-radius: 10px;"width="250px" alt="python_two" onclick="window.location.href = 'assests/python-two.html'">
+                                <center>
+                                    <h3>Python 2</h3>
+                                </center>
+                            </div>                            
+                            <div class="card">
+                                <img src="assests/scientific-computing-with-python.png" style="border-radius: 10px;"width="250px" alt="python_two" onclick="window.location.href = 'assests/scientific-computing-with-python.html'">
+                                <center>
+                                    <h3>Python</h3>
+                                </center>
+                            </div>
+
+                        </div>
+                    </center>
+                </div>
+            </div>
+
+            <div class="projects">
+                <center>
+                    <h1 style="margin-top: 50px;">Projects</h1>
+                </center>
+
+                <div>
+                    <center>
+                        <h2 style="margin-top: 10px;">HTML Projects</h2>
+
+                        <div class="card-list">
+                            <div class="card">
+                                <img src="projects/logo/Google_Clone.png" alt="" width="100%" onclick="window.location.href = 'projects/google.html'">
+                                <center>
+                                    <h3>Google Clone</h3>
+                                </center>
+                            </div>
+                            <div class="card">
+                                <img src="projects/logo/YouTube_Clone.png" alt="" width="100%" onclick="window.location.href = 'projects/youtube.html'">
+                                <center>
+                                    <h3>Youtube Clone</h3>
+                                </center>
+                            </div>
+                            <div class="card">
+                                <img src="projects/logo/Carrot_Browser.png" alt="" width="100%" onclick="window.location.href = 'projects/home.html'">
+                                <center>
+                                    <h3>Carrot Browser Website</h3>
+                                </center>
+                            </div>
+                        </div>
+
+                        <h2 style="margin-top: 10px;">Python Projects</h2>
+                        <div class="card">
+                            <img src="projects/logo/ByteBot.png" alt="" width="100%" onclick="window.location.href = 'https://discord.gg/KcvBunfnYQ'">
+                            <center>
+                                <h3>ByteBot</h3>
+                            </center>
+                        </div>
+                    </center>
+                </div>
+            </div>
+        </div>
+    </center>
+    <div class="footer">
+        <h4>Copyright IAM_ALONE</h4>
+    </div>
+
+    <script>
+        function change_theme() {
+            const themeButton = document.getElementById('themeButton');
+            const currentTheme = document.body.classList.contains('light-theme') ? 'light' : 'dark';
+
+            if (currentTheme === 'light') {
+                document.body.classList.replace('light-theme', 'dark-theme');
+                themeButton.textContent = "Dark";
+            } else {
+                document.body.classList.replace('dark-theme', 'light-theme');
+                themeButton.textContent = "Light";
+            }
+        }
+    </script>
+</body>
+</html>

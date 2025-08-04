@@ -1,0 +1,91 @@
+* {
+    padding: 0;
+    margin: 0;
+    color: black;
+    font-family: sans-serif;
+}
+
+body {
+    background: rgb(240, 240, 240);
+}
+
+#themeButton {
+    cursor: pointer;
+    position: absolute;
+    right: 0;
+    top: 0;
+    margin: 20px;
+    width: 100px;
+    height: 30px;
+    border: 0;
+    border-radius: 15px;
+}
+
+.main {
+    padding: 15px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px black;
+    background: white;
+    margin-top: 20px;
+    width: 60%;
+    
+    .certificates {
+        margin-top: 50px;
+    }
+
+    .card-list-title {
+        margin-top: 15px;
+    }
+    .card-list {
+        margin-top: 10px;
+    }
+    .card {
+        border-radius: 10px;
+        width: 250px;
+        display: inline-block;
+        transition: 250ms;
+    
+        img {
+            border-radius: 10px;
+        }
+
+        &:hover {
+            cursor: pointer;
+            box-shadow: 0 0 10px 0 black;
+            transform: scale(1.1);
+            background: rgb(228, 228, 228);
+        }
+    }
+}
+
+.footer {
+    margin-top: 30px;
+}
+
+.dark-theme {
+    background: rgb(31, 31, 31);
+
+    * {
+        color: white;
+    }
+
+    #themeButton {
+        background: rgb(44, 44, 44);
+
+        &:hover {
+            background: rgb(37, 37, 37);
+        }
+    }
+
+    .main {
+        background: rgb(44, 44, 44);
+        box-shadow: 0 0 10px rgb(150, 150, 150);
+
+        .card {
+            &:hover {
+                box-shadow: 0 0 10px 0 rgb(150, 150, 150);
+                background: rgb(44, 44, 44);
+            }
+        }
+    }
+}
